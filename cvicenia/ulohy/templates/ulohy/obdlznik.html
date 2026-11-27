@@ -1,11 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalkulacka</title>
-</head>
-<body>
+
+{% extends "ulohy/base.html" %}
+{% block titulok %}obdlznik{% endblock %}
+
+{% block obsah %}
+
     <h1>Zadaj cisla</h1>
     <form method="POST">
         {% csrf_token %}
@@ -18,8 +16,9 @@
         <button>Vypocitat</button>
     </form>
     {% if vysledok != None %}
+    <div class="alert alert-success" role="alert">
         <p>Vysledok: {{vysledok}}</p>
+    </div>
+        
     {% endif %}
-    
-</body>
-</html>
+{% endblock %}

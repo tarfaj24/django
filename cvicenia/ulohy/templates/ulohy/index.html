@@ -1,0 +1,16 @@
+
+{% extends "ulohy/base.html" %}
+{% block titulok %}pozdrav{% endblock %}
+
+{% block obsah %}
+    <h1>Moje cvičenia</h1>
+    <ul>
+        <a class="nav-link" href="{% url 'pozdrav' %}">Pozdrav</a>
+        <a class="nav-link" href="{% url 'sucet' %}"> Súčet</a>
+        <a class="nav-link" href="{% url 'obdlznik' %}">Obdĺžnik</a>
+        <a class="nav-link" href="{% url 'kalkulacka' %}">Kalkulačka</a>
+        <a class="nav-link" href="{% url 'o_mne' %}">O_mne</a>
+        <a class="nav-link" href="{% url 'rozvrh' %}">Rozvrh</a>
+        <a class="nav-link" href="{% url 'vek' %}">Vek</a>
+    </ul>
+{% endblock %}

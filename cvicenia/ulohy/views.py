@@ -75,3 +75,6 @@ def vek(request):
         rok_narodenia = int(request.POST["rok"])
         vek = akt_rok - rok_narodenia
     return render(request, "ulohy/vek.html", {"vek": vek})
+
+def index(request):
+    return render(request, "ulohy/index.html")
