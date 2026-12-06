@@ -1,3 +1,5 @@
+{% extends "ulohy/base.html" %}
+{% block obsah %}
 <form method="POST">
     {% csrf_token %}
     <label for="teplota">Zadaj teplotu:</label>
@@ -7,8 +9,9 @@
         <option value="F_to_C">°F → °C</option>
         <option value="C_to_F">°C → °F</option>
     </select>
-    <button>Prepocitaj teplotu</button>
+    <button class="btn btn-primary">Prepocitaj teplotu</button>
     {% if vysledok != None %}
-    <h1>Vysledok: {{vysledok}}</h1>
+    <h1 class="alert alert-success mt-3">Vysledok: {{vysledok}}</h1>
     {% endif %}
 </form>
+{% endblock %}

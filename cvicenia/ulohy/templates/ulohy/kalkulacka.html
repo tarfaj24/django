@@ -12,9 +12,9 @@
             <option value="*">*</option>
         </select>
         <input type="number" name="b" required>
-        <button>Vypocitat</button>
+        <button class="btn btn-primary">Vypocitat</button>
     </form>
     {% if vysledok != None %}
-        <p>Vysledok: {{vysledok}}</p>
+        <p class="alert alert-success mt-3">Vysledok: {{vysledok}}</p>
     {% endif %}
 {% endblock %}

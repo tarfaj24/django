@@ -13,11 +13,11 @@
             <option value="obsah">obsah</option>
         </select>
         <input type="text" name="b" required>
-        <button>Vypocitat</button>
+        <button class="btn btn-primary">Vypocitat</button>
     </form>
     {% if vysledok != None %}
     <div class="alert alert-success" role="alert">
-        <p>Vysledok: {{vysledok}}</p>
+        <p class="alert alert-success mt-3">Vysledok: {{vysledok}}</p>
     </div>
         
     {% endif %}

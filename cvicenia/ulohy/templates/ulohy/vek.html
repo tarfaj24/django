@@ -2,13 +2,13 @@
 {% block titulok %}pozdrav{% endblock %}
 
 {% block obsah %}
-    <h1>Zadaj cisla</h1>
+    <h1>Zadaj rok narodenia</h1>
     <form method="POST">
         {% csrf_token %}
         <input type="number" name="rok" required>
-        <button>Vypocitat</button>
+        <button class="btn btn-primary"> Vypocitat</button>
     </form>
     {% if vek != None %}
-        <p>Tvoj vek: {{vek}}</p>
+        <p class="alert alert-success mt-3">Tvoj vek: {{vek}}</p>
     {% endif %}
 {% endblock %}

@@ -1,0 +1,11 @@
+
+{% extends "ulohy/base.html" %}
+{% block titulok %}du_index{% endblock %}
+
+{% block obsah %}
+    <h1>Moje Domáce</h1>
+    <ul>
+        <li><a class="nav-link" href="{% url 'du2_vizitka' %}">Vizitka</a></li>
+        <li><a class="nav-link" href="{% url 'du3_teplota' %}">Teplota</a></li>
+    </ul>
+{% endblock %}

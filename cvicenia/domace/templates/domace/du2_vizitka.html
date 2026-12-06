@@ -1,3 +1,5 @@
+{% extends "ulohy/base.html" %}
+{% block obsah %}
 <h1>Moje meno: {{meno}}</h1>
 <h1>Trieda: {{trieda}}</h1>
 {% if vek > 17%}
@@ -15,3 +17,4 @@
     <li>Žiadne oblubene predmet</li>
     {%endfor%}
 </ul>
+{% endblock %}

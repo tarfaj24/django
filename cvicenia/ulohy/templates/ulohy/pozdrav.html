@@ -6,10 +6,10 @@
     <h1>Pozdrav<h1>
     <form method ="get">
         <label>Meno: <input type="text" name="meno"></label>
-        <button>Odoslať</button>
+        <button class="btn btn-primary">Odoslať</button>
 
         {% if meno %}
-            <p>Ahoj, {{meno}}</p>
+            <p class="alert alert-success mt-3">Ahoj, {{meno}}</p>
         {%endif%}
     </form>
 {% endblock %}
