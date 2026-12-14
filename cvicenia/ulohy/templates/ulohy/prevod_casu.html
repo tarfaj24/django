@@ -1,0 +1,15 @@
+{% extends "ulohy/base.html" %}
+{% block titulok %}Prevod času{% endblock %}
+
+{% block obsah %}
+    <h1>Zadaj cisla</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <label for="sekundy"></label>
+        <input type="number" name="sekundy" required>
+        <button class="btn btn-primary">Previesť na dni</button>
+    </form>
+    {% if cas != None %}
+        <p class="alert alert-success mt-3">Vysledok: {{cas}}</p>
+    {% endif %}
+{% endblock %}

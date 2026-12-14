@@ -1,0 +1,26 @@
+{% extends "ulohy/base.html" %}
+{% block titulok %}pozdrav{% endblock %}
+
+{% block obsah %}
+    <h1>Zadaj cisla</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <input name="a" type="number" step="any" required>
+        <select name="vyber_operatora" id="vyber_operatora">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+            <option value="%">%</option>
+            <option value="//">//</option>
+        </select>
+        <input type="number" step="any" name="b" required>
+        <button class="btn btn-primary">Vypocitat</button>
+    </form>
+    {% if error_text != None %}
+        <p class="alert alert-success mt-3">Error: {{error_text}}</p>
+    {% endif %}
+    {% if vysledok != None %}
+        <p class="alert alert-success mt-3">Vysledok: {{vysledok}}</p>
+    {% endif %}
+{% endblock %}
